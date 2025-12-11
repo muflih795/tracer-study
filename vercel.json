@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/kampanye/send",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/kampanye/reminder1",
+      "schedule": "10 * * * *"
+    },
+    {
+      "path": "/api/kampanye/reminder2",
+      "schedule": "20 * * * *"
+    }
+  ]
+}
